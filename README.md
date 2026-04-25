@@ -13,7 +13,7 @@ A full-stack restaurant web application built with the MERN stack, featuring a d
 ### Home Page
 A welcoming hero section introducing the restaurant with smooth navigation and a call-to-action for reservations.
 
-![Home](Home.png)
+![Home](/Home.png)
 
 ---
 
