@@ -20,42 +20,42 @@ A welcoming hero section introducing the restaurant with smooth navigation and a
 ### Popular Dishes
 Showcases the restaurant's most popular dishes fetched dynamically from MongoDB.
 
-![Popular Dishes](screenshots/PopularDishes.png)
+![Popular Dishes](frontend/screenshots/PopularDishes.png)
 
 ---
 
 ### Services
 Highlights the key services offered by the restaurant.
 
-![Services](screenshots/Services.png)
+![Services](frontend/screenshots/Services.png)
 
 ---
 
 ### Statistics
 Displays key restaurant stats — customers served, dishes, and experience.
 
-![Statistics](screenshots/Statistic.png)
+![Statistics](frontend/screenshots/Statistic.png)
 
 ---
 
 ### Our Staff
 Meet the team behind the restaurant — staff profiles displayed in a clean grid layout.
 
-![Our Staff](screenshots/OurStaff.png)
+![Our Staff](frontend/screenshots/OurStaff.png)
 
 ---
 
 ### Reservation
 A reservation form allowing customers to book a table directly from the website.
 
-![Reservation](screenshots/Reservation.png)
+![Reservation](frontend/screenshots/Reservation.png)
 
 ---
 
 ### About Us
 The restaurant's story, mission, and values.
 
-![About Us](screenshots/AboutUs.png)
+![About Us](frontend/screenshots/AboutUs.png)
 
 ---
 
